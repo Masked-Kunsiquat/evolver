@@ -1,0 +1,16 @@
+[gd_scene load_steps=3 format=3 uid="uid://c66pqck1fhlgs"]
+
+[ext_resource type="Script" uid="uid://c8palhi3ln8ju" path="res://scripts/systems/CreatureBrain.gd" id="1_rvslj"]
+[ext_resource type="PackedScene" uid="uid://dt8mqw62p3jhr" path="res://scenes/creature/CreatureStage0.tscn" id="2_0bbpv"]
+
+[node name="Node" type="Node"]
+
+[node name="CreatureBrain" type="Node" parent="."]
+script = ExtResource("1_rvslj")
+
+[node name="CreatureStage0" parent="." instance=ExtResource("2_0bbpv")]
+position = Vector2(526, 203)
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(529, 203)
+limit_enabled = false
